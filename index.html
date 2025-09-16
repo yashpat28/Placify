@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Placify - Placement Help</title>
+
+    <link rel="stylesheet" href="style.css">
+   
+</head>
+
+<body>
+   
+
+    <header>
+        <h1>Welcome to Placify</h1>
+        <p>A platform where students share their placement experiences, tips, questions, and more.</p>
+
+        <nav>
+            <a href="index.html">Home</a> |
+            <a href="about.html">About</a>|
+            <a href="view.html">View All</a>
+        </nav>
+    </header>
+       
+        <main>
+           <!-- <script>
+  async function loadExperiences() {
+    try {
+      const response = await fetch("http://localhost:5000/experiences");
+      const experiences = await response.json();
+
+      const container = document.getElementById("experience-container");
+      container.innerHTML = ""; // Clear old content
+
+      experiences.forEach(exp => {
+        const card = document.createElement("div");
+        card.className = "experience-card";
+        card.innerHTML = `
+          <h3>${exp.name} (${exp.company})</h3>
+          <p><strong>Status:</strong> ${exp.type}</p>
+          <p><strong>Difficulty:</strong> ${exp.difficulty}</p>
+          <p>${exp.experience}</p>
+        `;
+        container.appendChild(card);
+      });
+    } catch (err) {
+      console.error("Failed to load experiences:", err);
+    }
+  }
+
+  // Load experiences when page opens
+  window.onload = loadExperiences;
+</script> -->
+
+<h2>Placement Experiences</h2>
+
+<input type="text" id="search-box" placeholder="Search by name or company">
+<select id="filter-status">
+  <option value="">All Status</option>
+  <option value="Placed">on-campus</option>
+  <option value="Not Placed">off-campus</option>
+</select>
+<select id="filter-difficulty">
+  <option value="">All Difficulty</option>
+  <option value="Easy">Easy</option>
+  <option value="Medium">Medium</option>
+  <option value="Hard">Hard</option>
+</select>
+
+<div id="experience-container"></div>
+
+
+
+
+
+<!-- 
+    <h2>Recent Placement Experiences</h2>
+
+    <div class="card">
+        <h3>Ramesh Sutar</h3>
+        <p><strong>Company:</strong> Infosys</p>
+        <p><strong>Experience:</strong> Cleared aptitude and coding rounds via PrepInsta. Interview questions were from DBMS and Python.</p>
+    </div>
+
+    <div class="card">
+        <h3>Pooja Patil</h3>
+        <p><strong>comapny:</strong>LTI Mindtree</p>
+        <p><strong>Experince:</strong>Cleard apptitude and coding round from youtube.Interview questions were on project</p>
+    </div>
+
+    <div class="card">
+        <h3>Priya Mehta</h3>
+        <p><strong>Company:</strong> TCS Digital</p>
+        <p><strong>Experience:</strong> Faced 2 coding rounds and 1 TR+HR. Most questions were from LeetCode. HR was friendly.</p>
+    </div>
+
+    
+<button class="btn">Get Started</button> -->
+
+
+    <!-- <h2>Submit Your Placement Experience</h2> -->
+
+    <h4>Recent Submissions</h4>
+<div id="experienceList"></div>
+
+ <h2>Submit Your Placement Experience</h2>
+<form class="form">
+    <label for="name">Full Name:</label><br>
+    <input type="text" id="name" name="name" required><br><br>
+
+    <label for="company">Company Placed In:</label><br>
+    <input type="text" id="company" name="company" required><br><br>
+
+    <label for="experience">Experience Details:</label><br>
+    <textarea id="experience" name="experience" rows="4" required></textarea><br><br>
+
+    <label>Was it On-Campus or Off-Campus?</label><br>
+    <input type="radio" name="type" value="on-campus" checked> on-campus
+    <input type="radio" name="type" value="off-campus"> off-campus <br><br>
+
+    <label for="difficulty">Difficulty Level:</label><br>
+    <select id="difficulty" name="difficulty">
+        <option value="easy">Easy</option>
+        <option value="medium">Medium</option>
+        <option value="hard">Hard</option>
+    </select><br><br>
+
+    <div class="submit-btn-container">
+    <input type="submit" value="Submit" class="btn">
+</div>
+
+
+</form>
+
+
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Placify. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
